@@ -126,14 +126,14 @@
     "entry": [{"class": "Pre-KG", "minAge": 3, "maxAge": 4, "cutoff": "06-01"}, {"class": "LKG", "minAge": 4, "maxAge": 5, "cutoff": "06-01"}],
     "applyMonth": 11,
     "sessionMonth": 6,
-    "status": "expected",
+    "status": "check",
     "expectedText": "usually November",
-    "statusNote": "The school's admission page says Kindergarten admissions usually open in November for the next year. Age is counted on 1 June 2027: Pre-KG 3+, LKG 4+. No test for Kindergarten classes. The Pre-KG and LKG 2027-28 pages are up but show no dates yet — check the school's home page or call the office.",
+    "statusNote": "On 2 Dec 2026 the school's admission page marks Pre-KG and LKG 2027-28 as 'Admissions closed', but gives no dates — it is not clear whether the round is over or not yet open. Call the kindergarten office to ask. Age is counted on 1 June 2027: Pre-KG 3+, LKG 4+. No test for Kindergarten classes.",
     "link": "https://www.christujayanthi.ac.in/admissions/",
     "linkLabel": "School admission page",
     "source": "https://www.christujayanthi.ac.in/admissions/",
     "sourceType": "official",
-    "checkedOn": "2026-11-18"
+    "checkedOn": "2026-12-02"
   },
   {
     "school": "The Choice School",
